@@ -1,0 +1,62 @@
+# Core Framework
+fastapi==0.124.4
+uvicorn==0.38.0
+python-multipart==0.0.20
+python-jose==3.5.0
+passlib==1.7.4
+bcrypt==5.0.0
+
+# Database
+sqlalchemy==2.0.45
+alembic==1.17.2
+asyncpg==0.31.0
+redis==7.1.0
+
+# Network Monitoring
+scapy==2.6.1
+psutil==7.1.3
+python-nmap==0.7.1
+
+# Email Security
+aiosmtplib==5.0.0
+email-validator==2.3.0
+python-magic==0.4.27
+oletools==0.60.2
+
+# AI/ML
+scikit-learn==1.8.0
+tensorflow==2.20.0
+numpy==2.3.5
+pandas==2.3.3
+joblib==1.5.2
+scipy==1.16.3
+keras==3.12.0
+
+# Threat Intelligence
+requests==2.32.5
+aiohttp==3.13.2
+feedparser==6.0.12
+
+# Security Scanning
+python-whois==0.9.6
+dnspython==2.8.0
+cryptography==46.0.3
+
+# Logging & Monitoring
+loguru==0.7.3
+prometheus-client==0.23.1
+
+# Utils
+pydantic==2.12.5
+pydantic-settings==2.12.0
+python-dotenv==1.2.1
+apscheduler==3.11.1
+aiofiles==25.1.0
+httpx==0.28.1
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.24.0
+pytest-cov==6.0.0
+aiosqlite==0.20.0
+packaging==24.2
